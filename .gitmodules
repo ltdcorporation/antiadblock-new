@@ -1,0 +1,6 @@
+[submodule "vendor/anti-adblock-killer"]
+	path = vendor/anti-adblock-killer
+	url = https://github.com/reek/anti-adblock-killer.git
+[submodule "vendor/f-ck-avgle-antiadblock"]
+	path = vendor/f-ck-avgle-antiadblock
+	url = https://github.com/mun3/F-ckAvgleAntiAdblock.git
